@@ -57,6 +57,8 @@ node server.js
 
 Backend runs at http://localhost:5000
 
+```
+
 ## Frontend Setup
 ```bash
 cd ../frontend
@@ -65,6 +67,7 @@ npm start ```
 
 Frontend runs at http://localhost:3000
 
+```
 ---
 
 ## 🔑 Usage
