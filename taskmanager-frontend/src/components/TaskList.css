@@ -1,0 +1,66 @@
+.task-list {
+  margin: 20px 0;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  box-shadow: 0 0 15px rgba(0, 255, 204, 0.3);
+}
+
+.task-item {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.task-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 12px rgba(0, 255, 204, 0.4);
+}
+
+.task-title {
+  font-weight: bold;
+  color: #00ffcc;
+}
+
+.task-item.done .task-title {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.task-buttons button {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.task-buttons .done-btn {
+  background: #00ffcc;
+  color: #000;
+}
+
+.task-buttons .done-btn:hover {
+  background: #009999;
+  color: #fff;
+}
+
+.task-buttons .delete-btn {
+  background: #ff00aa;
+  color: #fff;
+}
+
+.task-buttons .delete-btn:hover {
+  background: #cc0077;
+}
